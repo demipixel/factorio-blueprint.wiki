@@ -1,0 +1,1 @@
+[Click here to go to the documentation!](https://demipixel.github.io/factorio-blueprint/#/)
